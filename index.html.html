@@ -8,8 +8,12 @@
 
 <!-- PostHog -->
 <script>
-  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]);t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(a!==void 0?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return a!=="posthog"&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys getNextSurveyStep onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
-  posthog.init('phc_wvTjbAx6q6rNdGdqvpJWmqon82xsYVIaFrTqRUgZWvl', { api_host: 'https://app.posthog.com' });
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog&&window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split('.');2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement('script')).type='text/javascript',p.crossOrigin='anonymous',p.async=!0,p.src=s.api_host.replace('.i.posthog.com','-assets.i.posthog.com')+'/static/array.js',(r=t.getElementsByTagName('script')[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a='posthog',u.people=u.people||[],u.toString=function(t){var e='posthog';return'posthog'!==a&&(e+='.'+a),t||(e+=' (stub)'),e},u.people.toString=function(){return u.toString(1)+'.people (stub)'},o='ci init Pi Ci ft Oi Fi ki capture calculateEventProperties Ui register register_once register_for_session unregister unregister_for_session Bi getFeatureFlag getFeatureFlagPayload getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey displaySurvey cancelPendingSurvey canRenderSurvey canRenderSurveyAsync identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException startExceptionAutocapture stopExceptionAutocapture loadToolbar get_property getSessionProperty ji Di createPersonProfile setInternalOrTestUser zi Ti Hi opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing get_explicit_consent_status is_capturing clear_opt_in_out_capturing Ai debug bt Ni getPageViewId captureTraceFeedback captureTraceMetric Ei'.split(' '),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_wvTjbAx6q6rNdGdqvpJWmqon82xsYVIaFrTqRUgZWvl', {
+  api_host: 'https://us.i.posthog.com',
+  defaults: '2026-01-30',
+  person_profiles: 'identified_only'
+});
 </script>
 
 <style>
@@ -31,7 +35,6 @@
     padding: 0 24px;
   }
 
-  /* ── HERO ── */
   .hero { padding: 72px 0 64px; }
 
   .eyebrow {
@@ -73,7 +76,6 @@
     line-height: 1.65;
   }
 
-  /* ── VIDEO ── */
   .video-wrap {
     margin: 48px auto 0;
     max-width: 720px;
@@ -140,7 +142,6 @@
 
   .video-label { font-size: 13px; color: #6b82a8; letter-spacing: 0.04em; }
 
-  /* ── BOTÕES ── */
   .btn {
     display: inline-block;
     padding: 18px 40px;
@@ -166,7 +167,6 @@
   .btn-wrap { margin: 40px 0 0; }
   .btn-note { font-size: 12px; color: #3d5070; margin-top: 12px; }
 
-  /* ── SEÇÕES ── */
   .section { padding: 72px 0; }
 
   .section-title {
@@ -185,7 +185,6 @@
     margin: 0 auto 32px;
   }
 
-  /* ── CARDS ── */
   .card {
     background: linear-gradient(180deg, #0e1729 0%, #0a1020 100%);
     border: 1px solid rgba(255,255,255,0.07);
@@ -194,7 +193,6 @@
     box-shadow: 0 8px 40px rgba(0,0,0,0.35);
   }
 
-  /* ── LISTAS ── */
   .pain-list, .benefit-list, .neutral-list {
     list-style: none;
     padding: 0;
@@ -244,7 +242,6 @@
     flex-shrink: 0;
   }
 
-  /* ── TRUTH CARD ── */
   .truth-card {
     background: linear-gradient(135deg, rgba(96,184,255,0.06), rgba(123,92,255,0.08));
     border: 1px solid rgba(111,124,255,0.2);
@@ -269,7 +266,6 @@
     line-height: 1.65;
   }
 
-  /* ── FASES ── */
   .phases-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
@@ -305,7 +301,6 @@
   .phase-item h4 { margin: 0 0 5px; font-size: 0.95rem; font-weight: 700; color: #dce8ff; }
   .phase-item p { margin: 0; font-size: 0.875rem; color: #5a728f; }
 
-  /* ── DOIS CARDS ── */
   .two-col {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -317,7 +312,6 @@
   .two-col .card { text-align: left; }
   .two-col .card h3 { font-size: 0.95rem; font-weight: 700; margin: 0 0 18px; }
 
-  /* ── OFERTA ── */
   .offer-card {
     background: linear-gradient(160deg, #0d1930 0%, #08101e 100%);
     border: 1px solid rgba(111,124,255,0.28);
@@ -388,7 +382,6 @@
 
   .urgency { font-size: 12px; color: #3d5070; margin-top: 14px; }
 
-  /* ── FAQ ── */
   .faq-list {
     display: grid;
     gap: 10px;
@@ -407,7 +400,6 @@
   .faq-item strong { display: block; color: #dce8ff; font-size: 0.95rem; margin-bottom: 8px; }
   .faq-item span { font-size: 0.9rem; color: #5a728f; line-height: 1.55; }
 
-  /* ── FECHAMENTO ── */
   .closing { padding: 72px 0 88px; }
 
   .closing-card {
@@ -435,14 +427,11 @@
     display: block;
   }
 
-  /* ── DIVIDER ── */
   .divider {
     height: 1px;
     background: linear-gradient(90deg, transparent, rgba(255,255,255,0.065), transparent);
   }
 
-
-  /* ── RESPONSIVE ── */
   @media (max-width: 680px) {
     .hero { padding: 48px 0 52px; }
     .section { padding: 56px 0; }
@@ -459,10 +448,6 @@
 </head>
 
 <body>
-
-<!-- ══════════════════════
-     HERO
-══════════════════════ -->
 <section class="hero" id="hero">
   <div class="container">
     <div class="eyebrow">🧠 Protocolo Destravando o Cérebro com TDAH</div>
@@ -497,9 +482,6 @@
 
 <div class="divider"></div>
 
-<!-- ══════════════════════
-     DOR
-══════════════════════ -->
 <section class="section" id="pain-section">
   <div class="container">
     <h2 class="section-title">Você não está travado só na produtividade…</h2>
@@ -523,9 +505,6 @@
 
 <div class="divider"></div>
 
-<!-- ══════════════════════
-     VERDADE
-══════════════════════ -->
 <section class="section" id="truth-section">
   <div class="container">
     <div class="truth-card" style="max-width:660px; margin:0 auto;">
@@ -545,9 +524,6 @@
 
 <div class="divider"></div>
 
-<!-- ══════════════════════
-     CONSEQUÊNCIA
-══════════════════════ -->
 <section class="section" id="consequence-section">
   <div class="container">
     <h2 class="section-title">Se nada mudar…</h2>
@@ -570,9 +546,6 @@
 
 <div class="divider"></div>
 
-<!-- ══════════════════════
-     SOLUÇÃO
-══════════════════════ -->
 <section class="section" id="solution-section">
   <div class="container">
     <div class="truth-card" style="max-width:660px; margin:0 auto;">
@@ -591,9 +564,6 @@
 
 <div class="divider"></div>
 
-<!-- ══════════════════════
-     MÉTODO
-══════════════════════ -->
 <section class="section" id="method-section">
   <div class="container">
     <h2 class="section-title">O Protocolo LEVANTA</h2>
@@ -643,9 +613,6 @@
 
 <div class="divider"></div>
 
-<!-- ══════════════════════
-     VALOR
-══════════════════════ -->
 <section class="section" id="value-section">
   <div class="container">
     <h2 class="section-title">Tudo que você precisa para aplicar</h2>
@@ -669,9 +636,6 @@
 
 <div class="divider"></div>
 
-<!-- ══════════════════════
-     DIFERENCIAL
-══════════════════════ -->
 <section class="section" id="differentiator-section">
   <div class="container">
     <h2 class="section-title">Por que isso funciona quando você já tentou de tudo?</h2>
@@ -694,9 +658,6 @@
 
 <div class="divider"></div>
 
-<!-- ══════════════════════
-     PRA QUEM É
-══════════════════════ -->
 <section class="section" id="audience-section">
   <div class="container">
     <h2 class="section-title">Esse protocolo é pra você?</h2>
@@ -725,9 +686,6 @@
 
 <div class="divider"></div>
 
-<!-- ══════════════════════
-     OFERTA
-══════════════════════ -->
 <section class="section" id="offer-section">
   <div class="container">
     <div class="offer-card">
@@ -766,9 +724,6 @@
 
 <div class="divider"></div>
 
-<!-- ══════════════════════
-     FAQ
-══════════════════════ -->
 <section class="section" id="faq-section">
   <div class="container">
     <h2 class="section-title">Perguntas frequentes</h2>
@@ -797,9 +752,6 @@
 
 <div class="divider"></div>
 
-<!-- ══════════════════════
-     FECHAMENTO
-══════════════════════ -->
 <section class="closing" id="closing-section">
   <div class="container">
     <div class="closing-card">
@@ -820,74 +772,154 @@
   </div>
 </section>
 
-
-<!-- ══════════════════════
-     TRACKING POSTHOG
-══════════════════════ -->
 <script>
 document.addEventListener('DOMContentLoaded', function () {
+  const PRODUCT = 'destravando_tdah';
+  const PAGE_TYPE = 'sales_page';
+  const OFFER_PRICE = 317.60;
+  const FULL_PRICE = 397;
+  const COUPON = 'LEVANTA20';
 
-  posthog.capture('landing viewed', {
-    page: 'destravando_tdah',
-    offer_price: 317.60,
-    full_price: 397,
-    coupon: 'LEVANTA20'
-  });
+  function getParams() {
+    const params = new URLSearchParams(window.location.search);
+    return {
+      lead_id: params.get('lead_id') || localStorage.getItem('lead_id') || '',
+      utm_source: params.get('utm_source') || '',
+      utm_medium: params.get('utm_medium') || '',
+      utm_campaign: params.get('utm_campaign') || '',
+      utm_content: params.get('utm_content') || '',
+      utm_term: params.get('utm_term') || '',
+      src: params.get('src') || '',
+      result: params.get('result') || ''
+    };
+  }
 
-  const hero  = document.getElementById('hero-cta');
+  function baseProps() {
+    return {
+      product: PRODUCT,
+      page_type: PAGE_TYPE,
+      page_url: window.location.href,
+      page_path: window.location.pathname,
+      page_title: document.title,
+      offer_price: OFFER_PRICE,
+      full_price: FULL_PRICE,
+      coupon: COUPON,
+      ...getParams()
+    };
+  }
+
+  function safeCapture(eventName, extraProps) {
+    try {
+      if (window.posthog && typeof window.posthog.capture === 'function') {
+        window.posthog.capture(eventName, {
+          ...baseProps(),
+          ...(extraProps || {})
+        });
+      }
+    } catch (err) {
+      console.error('Erro ao enviar evento para o PostHog:', eventName, err);
+    }
+  }
+
+  function appendLeadIdToCheckoutLinks() {
+    const params = getParams();
+    const leadId = params.lead_id;
+    if (leadId) {
+      localStorage.setItem('lead_id', leadId);
+    }
+
+    document.querySelectorAll('a[href]').forEach(link => {
+      try {
+        const url = new URL(link.href, window.location.origin);
+        if (url.hostname.includes('kiwify') && leadId) {
+          url.searchParams.set('lead_id', leadId);
+        }
+        link.href = url.toString();
+      } catch (e) {}
+    });
+  }
+
+  appendLeadIdToCheckoutLinks();
+
+  safeCapture('destravando_page_viewed');
+
+  const hero = document.getElementById('hero-cta');
   const offer = document.getElementById('offer-cta');
   const final = document.getElementById('final-cta');
-  const vsl   = document.getElementById('vsl-player');
+  const vsl = document.getElementById('vsl-player');
 
   if (hero) {
-    hero.addEventListener('click', () => {
-      posthog.capture('cta click', {
-        location: 'hero',
-        offer_price: 317.60,
-        coupon: 'LEVANTA20'
+    hero.addEventListener('click', function () {
+      safeCapture('destravando_cta_clicked', {
+        cta_location: 'hero',
+        cta_text: (hero.textContent || '').trim(),
+        destination_url: hero.href
       });
     });
   }
 
   if (offer) {
-    offer.addEventListener('click', () => {
-      posthog.capture('cta click', {
-        location: 'offer',
-        offer_price: 317.60,
-        coupon: 'LEVANTA20'
+    offer.addEventListener('click', function () {
+      safeCapture('destravando_cta_clicked', {
+        cta_location: 'offer',
+        cta_text: (offer.textContent || '').trim(),
+        destination_url: offer.href
       });
     });
   }
 
   if (final) {
-    final.addEventListener('click', () => {
-      posthog.capture('cta click', {
-        location: 'final',
-        offer_price: 317.60,
-        coupon: 'LEVANTA20'
+    final.addEventListener('click', function () {
+      safeCapture('destravando_cta_clicked', {
+        cta_location: 'final',
+        cta_text: (final.textContent || '').trim(),
+        destination_url: final.href
       });
     });
   }
 
   if (vsl) {
-    vsl.addEventListener('click', () => {
-      posthog.capture('vsl click');
+    vsl.addEventListener('click', function () {
+      safeCapture('destravando_vsl_clicked', {
+        element_id: 'vsl-player'
+      });
     });
   }
+
+  const viewedSections = new Set();
 
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (!entry.isIntersecting) return;
-      posthog.capture('section view', { section: entry.target.id });
+      const sectionId = entry.target.id;
+      if (!sectionId || viewedSections.has(sectionId)) return;
+
+      viewedSections.add(sectionId);
+
+      safeCapture('destravando_section_viewed', {
+        section_id: sectionId
+      });
+
       observer.unobserve(entry.target);
     });
   }, { threshold: 0.5 });
 
-  ['method-section', 'offer-section', 'faq-section'].forEach(id => {
+  [
+    'pain-section',
+    'truth-section',
+    'consequence-section',
+    'solution-section',
+    'method-section',
+    'value-section',
+    'differentiator-section',
+    'audience-section',
+    'offer-section',
+    'faq-section',
+    'closing-section'
+  ].forEach(id => {
     const el = document.getElementById(id);
     if (el) observer.observe(el);
   });
-
 });
 </script>
 
