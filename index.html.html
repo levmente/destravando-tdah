@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Protocolo Destravando o Cérebro com TDAH</title>
+<meta name="description" content="Se você sabe o que precisa fazer, por que você não faz? Conheça o Protocolo Destravando o Cérebro com TDAH.">
+
+<!-- PostHog -->
+<script>
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]);t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(a!==void 0?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return a!=="posthog"&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys getNextSurveyStep onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  posthog.init('phc_wvTjbAx6q6rNdGdqvpJWmqon82xsYVIaFrTqRUgZWvl', { api_host: 'https://app.posthog.com' });
+</script>
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: #060b14;
+    color: #eef2ff;
+    text-align: center;
+    line-height: 1.6;
+  }
+
+  .container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ── HERO ── */
+  .hero { padding: 72px 0 64px; }
+
+  .eyebrow {
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(111,124,255,0.35);
+    background: rgba(111,124,255,0.08);
+    color: #a5b4ff;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 5vw, 3.6rem);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    margin: 0 auto 20px;
+    max-width: 18ch;
+    color: #fff;
+  }
+
+  h1 em {
+    font-style: normal;
+    background: linear-gradient(90deg, #60b8ff, #a78bff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .hero-sub {
+    font-size: clamp(1rem, 2vw, 1.18rem);
+    color: #8fa3c8;
+    max-width: 52ch;
+    margin: 0 auto;
+    line-height: 1.65;
+  }
+
+  /* ── VIDEO ── */
+  .video-wrap {
+    margin: 48px auto 0;
+    max-width: 720px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.07);
+    background: #0a1122;
+    box-shadow: 0 32px 80px rgba(0,0,0,0.55);
+    cursor: pointer;
+  }
+
+  .video-topbar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    background: #0d1628;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .dot { width: 10px; height: 10px; border-radius: 50%; }
+  .dot-r { background: #ff6b6b; }
+  .dot-y { background: #ffd166; }
+  .dot-g { background: #06d6a0; }
+
+  .video-body {
+    aspect-ratio: 16 / 9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    background:
+      radial-gradient(circle at 30% 40%, rgba(96,184,255,0.1), transparent 45%),
+      radial-gradient(circle at 75% 65%, rgba(167,139,255,0.1), transparent 40%),
+      #080e1c;
+  }
+
+  .play-btn {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #60b8ff, #7b5cff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 0 14px rgba(111,124,255,0.1), 0 16px 40px rgba(111,124,255,0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .play-btn:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 0 18px rgba(111,124,255,0.1), 0 20px 50px rgba(111,124,255,0.35);
+  }
+
+  .play-btn::after {
+    content: '';
+    width: 0; height: 0;
+    border-top: 13px solid transparent;
+    border-bottom: 13px solid transparent;
+    border-left: 22px solid #fff;
+    margin-left: 5px;
+  }
+
+  .video-label { font-size: 13px; color: #6b82a8; letter-spacing: 0.04em; }
+
+  /* ── BOTÕES ── */
+  .btn {
+    display: inline-block;
+    padding: 18px 40px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #60b8ff 0%, #7b5cff 100%);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: clamp(0.95rem, 2vw, 1.1rem);
+    letter-spacing: 0.01em;
+    box-shadow: 0 12px 36px rgba(111,124,255,0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: none;
+    cursor: pointer;
+  }
+
+  .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 18px 48px rgba(111,124,255,0.45);
+  }
+
+  .btn-full { width: 100%; text-align: center; display: block; }
+  .btn-wrap { margin: 40px 0 0; }
+  .btn-note { font-size: 12px; color: #3d5070; margin-top: 12px; }
+
+  /* ── SEÇÕES ── */
+  .section { padding: 72px 0; }
+
+  .section-title {
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    margin: 0 auto 12px;
+    color: #fff;
+    max-width: 22ch;
+  }
+
+  .section-sub {
+    font-size: clamp(0.9rem, 1.8vw, 1.05rem);
+    color: #5a728f;
+    max-width: 52ch;
+    margin: 0 auto 32px;
+  }
+
+  /* ── CARDS ── */
+  .card {
+    background: linear-gradient(180deg, #0e1729 0%, #0a1020 100%);
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.35);
+  }
+
+  /* ── LISTAS ── */
+  .pain-list, .benefit-list, .neutral-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 10px;
+    text-align: left;
+  }
+
+  .pain-list li, .benefit-list li, .neutral-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    font-size: 1rem;
+    color: #c4d4ef;
+    padding: 14px 18px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.055);
+    border-radius: 12px;
+    line-height: 1.5;
+  }
+
+  .pain-list li::before {
+    content: '✕';
+    color: #ff7a7a;
+    font-weight: 900;
+    font-size: 12px;
+    margin-top: 3px;
+    flex-shrink: 0;
+  }
+
+  .benefit-list li::before {
+    content: '✓';
+    color: #5effa0;
+    font-weight: 900;
+    font-size: 12px;
+    margin-top: 3px;
+    flex-shrink: 0;
+  }
+
+  .neutral-list li::before {
+    content: '→';
+    color: #60b8ff;
+    font-weight: 900;
+    font-size: 13px;
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+
+  /* ── TRUTH CARD ── */
+  .truth-card {
+    background: linear-gradient(135deg, rgba(96,184,255,0.06), rgba(123,92,255,0.08));
+    border: 1px solid rgba(111,124,255,0.2);
+    border-radius: 20px;
+    padding: 40px 36px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.3);
+  }
+
+  .truth-card .big {
+    font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+    color: #dce8ff;
+    margin: 0 0 20px;
+  }
+
+  .truth-card p {
+    font-size: clamp(0.95rem, 1.8vw, 1.05rem);
+    color: #7a94b8;
+    margin: 0;
+    line-height: 1.65;
+  }
+
+  /* ── FASES ── */
+  .phases-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 12px;
+    margin-top: 32px;
+    text-align: left;
+  }
+
+  .phase-item {
+    padding: 22px 20px;
+    background: rgba(255,255,255,0.025);
+    border: 1px solid rgba(255,255,255,0.065);
+    border-radius: 16px;
+    transition: border-color 0.2s ease;
+  }
+
+  .phase-item:hover { border-color: rgba(111,124,255,0.28); }
+
+  .phase-letter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px; height: 36px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, rgba(96,184,255,0.16), rgba(123,92,255,0.26));
+    border: 1px solid rgba(255,255,255,0.08);
+    font-weight: 900;
+    font-size: 0.95rem;
+    color: #c5d9ff;
+    margin-bottom: 12px;
+  }
+
+  .phase-item h4 { margin: 0 0 5px; font-size: 0.95rem; font-weight: 700; color: #dce8ff; }
+  .phase-item p { margin: 0; font-size: 0.875rem; color: #5a728f; }
+
+  /* ── DOIS CARDS ── */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .two-col .card { text-align: left; }
+  .two-col .card h3 { font-size: 0.95rem; font-weight: 700; margin: 0 0 18px; }
+
+  /* ── OFERTA ── */
+  .offer-card {
+    background: linear-gradient(160deg, #0d1930 0%, #08101e 100%);
+    border: 1px solid rgba(111,124,255,0.28);
+    border-radius: 24px;
+    padding: 48px 44px;
+    box-shadow: 0 24px 80px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.03);
+    max-width: 580px;
+    margin: 0 auto;
+  }
+
+  .offer-tag {
+    display: inline-block;
+    padding: 6px 14px;
+    background: rgba(94,255,160,0.08);
+    border: 1px solid rgba(94,255,160,0.22);
+    border-radius: 999px;
+    color: #5effa0;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+
+  .old-price {
+    font-size: 0.95rem;
+    color: #3d5070;
+    text-decoration: line-through;
+    margin-bottom: 8px;
+  }
+
+  .price {
+    font-size: clamp(3.2rem, 9vw, 5.2rem);
+    font-weight: 900;
+    letter-spacing: -0.05em;
+    color: #fff;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .price-note { font-size: 13px; color: #3d5070; margin-bottom: 28px; }
+
+  .coupon-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 20px;
+    background: rgba(255,255,255,0.035);
+    border: 1px dashed rgba(255,255,255,0.13);
+    border-radius: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+  }
+
+  .coupon-label { font-size: 12px; color: #5a728f; text-align: left; margin-bottom: 4px; }
+  .coupon-code { font-size: 1.25rem; font-weight: 900; letter-spacing: 0.1em; color: #fff; }
+  .coupon-value { font-size: 12px; color: #5effa0; white-space: nowrap; font-weight: 600; }
+
+  .secure-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+    font-size: 12px;
+    color: #3d5070;
+  }
+
+  .urgency { font-size: 12px; color: #3d5070; margin-top: 14px; }
+
+  /* ── FAQ ── */
+  .faq-list {
+    display: grid;
+    gap: 10px;
+    max-width: 660px;
+    margin: 0 auto;
+    text-align: left;
+  }
+
+  .faq-item {
+    padding: 22px 24px;
+    background: linear-gradient(180deg, #0e1729 0%, #0a1020 100%);
+    border: 1px solid rgba(255,255,255,0.065);
+    border-radius: 16px;
+  }
+
+  .faq-item strong { display: block; color: #dce8ff; font-size: 0.95rem; margin-bottom: 8px; }
+  .faq-item span { font-size: 0.9rem; color: #5a728f; line-height: 1.55; }
+
+  /* ── FECHAMENTO ── */
+  .closing { padding: 72px 0 88px; }
+
+  .closing-card {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 44px 40px;
+    background: linear-gradient(135deg, rgba(96,184,255,0.05), rgba(123,92,255,0.07));
+    border: 1px solid rgba(111,124,255,0.18);
+    border-radius: 22px;
+  }
+
+  .closing-card p {
+    font-size: clamp(0.95rem, 1.8vw, 1.1rem);
+    color: #6b82a8;
+    margin: 0 0 10px;
+  }
+
+  .closing-card .closing-big {
+    font-size: clamp(1.3rem, 2.8vw, 1.75rem);
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: -0.025em;
+    line-height: 1.25;
+    margin: 20px 0 32px;
+    display: block;
+  }
+
+  /* ── DIVIDER ── */
+  .divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.065), transparent);
+  }
+
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 680px) {
+    .hero { padding: 48px 0 52px; }
+    .section { padding: 56px 0; }
+    .card { padding: 24px 18px; }
+    .offer-card { padding: 32px 22px; }
+    .closing-card { padding: 30px 22px; }
+    .truth-card { padding: 30px 22px; }
+    .coupon-box { flex-direction: column; text-align: center; }
+    .coupon-label { text-align: center; }
+    .two-col { grid-template-columns: 1fr; }
+    .phases-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+
+<body>
+
+<!-- ══════════════════════
+     HERO
+══════════════════════ -->
+<section class="hero" id="hero">
+  <div class="container">
+    <div class="eyebrow">🧠 Protocolo Destravando o Cérebro com TDAH</div>
+
+    <h1>Se você sabe o que precisa fazer… <em>por que você não faz?</em></h1>
+
+    <p class="hero-sub">
+      Não é preguiça. Não é falta de disciplina.<br>
+      É o seu cérebro funcionando contra você — e existe um jeito de destravar isso.
+    </p>
+
+    <div class="video-wrap" id="vsl-player">
+      <div class="video-topbar">
+        <span class="dot dot-r"></span>
+        <span class="dot dot-y"></span>
+        <span class="dot dot-g"></span>
+      </div>
+      <div class="video-body">
+        <div class="play-btn"></div>
+        <span class="video-label">Assistir apresentação completa</span>
+      </div>
+    </div>
+
+    <div class="btn-wrap">
+      <a class="btn" id="hero-cta" href="https://pay.kiwify.com.br/H7MGeEO" target="_blank" rel="noopener">
+        👉 QUERO DESTRAVAR MEU CÉREBRO
+      </a>
+      <p class="btn-note">Condição especial ativa nesta página — use o cupom LEVANTA20</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════
+     DOR
+══════════════════════ -->
+<section class="section" id="pain-section">
+  <div class="container">
+    <h2 class="section-title">Você não está travado só na produtividade…</h2>
+    <p class="section-sub">O problema vai muito além de não conseguir terminar tarefas.</p>
+
+    <div class="card" style="max-width:660px; margin:0 auto; text-align:left;">
+      <ul class="pain-list">
+        <li>Você começa coisas e não termina</li>
+        <li>Procrastina mesmo sabendo o que fazer</li>
+        <li>Começa a duvidar de si mesmo</li>
+        <li>Se sente atrasado em relação aos outros</li>
+        <li>Promete que vai mudar… e não muda</li>
+        <li>Isso vai destruindo sua confiança aos poucos</li>
+      </ul>
+      <p style="margin:20px 0 0; padding:18px 20px; background:rgba(111,124,255,0.07); border:1px solid rgba(111,124,255,0.14); border-radius:12px; color:#dce8ff; font-weight:700; font-size:1rem; text-align:center;">
+        E o pior: você sabe que tem potencial — mas não consegue usar.
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════
+     VERDADE
+══════════════════════ -->
+<section class="section" id="truth-section">
+  <div class="container">
+    <div class="truth-card" style="max-width:660px; margin:0 auto;">
+      <p class="big">Você não falha porque não quer.</p>
+      <p>
+        Você falha porque seu cérebro busca alívio imediato.
+        O TDAH não é falta de força de vontade — é uma desregulação que faz você
+        evitar esforço, buscar estímulo rápido e fugir de tudo que exige consistência.
+      </p>
+      <p style="margin-top:18px; color:#c4d4ef; font-weight:600;">
+        E enquanto você tenta resolver isso com motivação e disciplina…
+        continua preso no mesmo ciclo — sem entender por quê.
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════
+     CONSEQUÊNCIA
+══════════════════════ -->
+<section class="section" id="consequence-section">
+  <div class="container">
+    <h2 class="section-title">Se nada mudar…</h2>
+
+    <div class="card" style="max-width:660px; margin:0 auto;">
+      <p style="color:#dce8ff; font-size:clamp(1.05rem,2vw,1.3rem); font-weight:700; margin:0 0 22px; letter-spacing:-0.015em;">
+        Daqui a 1 ano, sua vida pode estar exatamente igual.
+      </p>
+      <ul class="neutral-list" style="margin-bottom:22px;">
+        <li>Mesmas promessas</li>
+        <li>Mesma frustração</li>
+        <li>Mesma sensação de estar ficando pra trás</li>
+      </ul>
+      <p style="margin:0; padding:16px 20px; background:rgba(255,122,122,0.06); border:1px solid rgba(255,122,122,0.14); border-radius:12px; color:#ff9a9a; font-weight:700; font-size:1rem;">
+        👉 Até quando você vai aceitar isso?
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════
+     SOLUÇÃO
+══════════════════════ -->
+<section class="section" id="solution-section">
+  <div class="container">
+    <div class="truth-card" style="max-width:660px; margin:0 auto;">
+      <p class="big">Seu cérebro não precisa de mais motivação.</p>
+      <p>
+        Ele precisa de um sistema. Uma estrutura que funcione do jeito que
+        o seu cérebro funciona — não contra ele.
+        Um caminho que te coloca em ação mesmo nos dias em que você não tem vontade nenhuma.
+      </p>
+      <p style="margin-top:18px; color:#dce8ff; font-weight:700; font-size:1.05rem;">
+        E é exatamente isso que esse protocolo faz.
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════
+     MÉTODO
+══════════════════════ -->
+<section class="section" id="method-section">
+  <div class="container">
+    <h2 class="section-title">O Protocolo LEVANTA</h2>
+    <p class="section-sub">
+      Não é só conteúdo. É um processo — um passo a passo para sair do travamento e entrar em ação.
+    </p>
+
+    <div class="phases-grid">
+      <div class="phase-item">
+        <div class="phase-letter">L</div>
+        <h4>Localizar</h4>
+        <p>Entender exatamente onde e por que você está travado.</p>
+      </div>
+      <div class="phase-item">
+        <div class="phase-letter">E</div>
+        <h4>Escolher</h4>
+        <p>Sair do piloto automático e assumir controle das suas decisões.</p>
+      </div>
+      <div class="phase-item">
+        <div class="phase-letter">V</div>
+        <h4>Vencer</h4>
+        <p>Quebrar os padrões e crenças que te sabotam há anos.</p>
+      </div>
+      <div class="phase-item">
+        <div class="phase-letter">A</div>
+        <h4>Agir</h4>
+        <p>Parar de planejar demais e finalmente começar.</p>
+      </div>
+      <div class="phase-item">
+        <div class="phase-letter">N</div>
+        <h4>Nutrir</h4>
+        <p>Criar consistência sem depender de motivação toda vez.</p>
+      </div>
+      <div class="phase-item">
+        <div class="phase-letter">T</div>
+        <h4>Transformar</h4>
+        <p>Mudar sua identidade e a forma como você age no mundo.</p>
+      </div>
+      <div class="phase-item">
+        <div class="phase-letter">A</div>
+        <h4>Alinhar</h4>
+        <p>Ter direção, propósito e clareza — e saber o que fazer com isso.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════
+     VALOR
+══════════════════════ -->
+<section class="section" id="value-section">
+  <div class="container">
+    <h2 class="section-title">Tudo que você precisa para aplicar</h2>
+    <p class="section-sub">Cada entrega foi pensada para aplicação real — não para você assistir e esquecer.</p>
+
+    <div class="card" style="max-width:660px; margin:0 auto;">
+      <ul class="benefit-list">
+        <li>Aulas práticas e diretas</li>
+        <li>Método completo em 7 fases</li>
+        <li>Exercícios para sair do travamento</li>
+        <li>Meditações guiadas</li>
+        <li>PDFs aplicáveis</li>
+        <li>Ferramentas de foco e rotina</li>
+      </ul>
+      <p style="margin:22px 0 0; color:#60b8ff; font-weight:700; font-size:0.95rem; text-align:center;">
+        Não é teoria. É aplicação.
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════
+     DIFERENCIAL
+══════════════════════ -->
+<section class="section" id="differentiator-section">
+  <div class="container">
+    <h2 class="section-title">Por que isso funciona quando você já tentou de tudo?</h2>
+
+    <div class="truth-card" style="max-width:660px; margin:0 auto;">
+      <p class="big" style="font-size:clamp(1.05rem,2vw,1.35rem);">
+        Porque o problema nunca foi falta de informação.
+      </p>
+      <p>
+        Você não precisa de mais conteúdo.
+        Você precisa de <strong style="color:#dce8ff;">estrutura, repetição e direção</strong> —
+        os três elementos que o cérebro com TDAH mais precisa para funcionar.
+      </p>
+      <p style="margin-top:16px; color:#dce8ff; font-weight:700; font-size:1rem;">
+        Aqui você aprende a agir mesmo sem vontade. E isso muda tudo.
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════
+     PRA QUEM É
+══════════════════════ -->
+<section class="section" id="audience-section">
+  <div class="container">
+    <h2 class="section-title">Esse protocolo é pra você?</h2>
+    <p class="section-sub">Seja honesto com você mesmo.</p>
+
+    <div class="two-col">
+      <div class="card">
+        <h3 style="color:#5effa0;">É pra você se…</h3>
+        <ul class="benefit-list">
+          <li>Está cansado de começar e parar</li>
+          <li>Quer sair do travamento</li>
+          <li>Quer clareza e consistência</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="color:#ff7a7a;">Não é pra você se…</h3>
+        <ul class="pain-list">
+          <li>Quer solução mágica</li>
+          <li>Não quer se aplicar</li>
+          <li>Quer só assistir e não agir</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════
+     OFERTA
+══════════════════════ -->
+<section class="section" id="offer-section">
+  <div class="container">
+    <div class="offer-card">
+      <div class="offer-tag">✦ Oferta especial desta página</div>
+
+      <h2 style="font-size:clamp(1.1rem,2.2vw,1.5rem); font-weight:500; color:#c4d4ef; margin:0 0 28px; letter-spacing:-0.02em;">
+        Protocolo Destravando o Cérebro com TDAH
+      </h2>
+
+      <div style="display:inline-block; padding:7px 16px; background:rgba(94,255,160,0.1); border:1px solid rgba(94,255,160,0.25); border-radius:999px; color:#5effa0; font-size:13px; font-weight:700; letter-spacing:0.06em; margin-bottom:18px;">
+        20% OFF
+      </div>
+
+      <p class="old-price">De R$397</p>
+      <div class="price">R$317,60</div>
+      <p class="price-note">20% de desconto com o cupom desta página</p>
+      <p class="price-note" style="margin-top:-18px; margin-bottom:24px;">ou 12x no cartão — verifique condições no checkout</p>
+
+      <div class="coupon-box">
+        <div style="text-align:left;">
+          <div class="coupon-label">Use este cupom no checkout</div>
+          <div class="coupon-code">LEVANTA20</div>
+        </div>
+        <div class="coupon-value">20% de desconto</div>
+      </div>
+
+      <a class="btn btn-full" id="offer-cta" href="https://pay.kiwify.com.br/H7MGeEO" target="_blank" rel="noopener">
+        👉 GARANTIR AGORA COM DESCONTO
+      </a>
+
+      <p class="secure-note">🔒 Pagamento seguro via Kiwify</p>
+      <p class="urgency">Essa condição pode sair do ar a qualquer momento.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════
+     FAQ
+══════════════════════ -->
+<section class="section" id="faq-section">
+  <div class="container">
+    <h2 class="section-title">Perguntas frequentes</h2>
+    <p class="section-sub">Tire suas dúvidas antes de decidir.</p>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <strong>Funciona sem diagnóstico formal de TDAH?</strong>
+        <span>Sim. O protocolo trabalha comportamento e ação — funciona para qualquer pessoa que se identifica com os padrões do TDAH, independente de laudo.</span>
+      </div>
+      <div class="faq-item">
+        <strong>Substitui tratamento médico ou psicológico?</strong>
+        <span>Não. Ele não substitui acompanhamento profissional. É uma ferramenta de aplicação prática que potencializa os resultados de qualquer tratamento.</span>
+      </div>
+      <div class="faq-item">
+        <strong>É difícil de aplicar?</strong>
+        <span>Não. O método é direto e aplicável desde o primeiro módulo — foi criado para quem já está no limite da frustração, não para quem tem tudo organizado.</span>
+      </div>
+      <div class="faq-item">
+        <strong>Por quanto tempo tenho acesso?</strong>
+        <span>Acesso completo ao conteúdo — verifique as condições de prazo na página de checkout.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════
+     FECHAMENTO
+══════════════════════ -->
+<section class="closing" id="closing-section">
+  <div class="container">
+    <div class="closing-card">
+      <p>Você não chegou até aqui por acaso.</p>
+      <p>Você já sabe o que precisa fazer.</p>
+
+      <span class="closing-big">
+        A única diferença agora é:<br>
+        ou você continua travado…<br>
+        ou finalmente destrava.
+      </span>
+
+      <a class="btn" id="final-cta" href="https://pay.kiwify.com.br/H7MGeEO" target="_blank" rel="noopener">
+        👉 QUERO DESTRAVAR MEU CÉREBRO
+      </a>
+      <p style="margin-top:12px; font-size:12px; color:#3d5070;">R$397 por R$317,60 — use o cupom LEVANTA20</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════
+     TRACKING POSTHOG
+══════════════════════ -->
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  posthog.capture('landing viewed', {
+    page: 'destravando_tdah',
+    offer_price: 317.60,
+    full_price: 397,
+    coupon: 'LEVANTA20'
+  });
+
+  const hero  = document.getElementById('hero-cta');
+  const offer = document.getElementById('offer-cta');
+  const final = document.getElementById('final-cta');
+  const vsl   = document.getElementById('vsl-player');
+
+  if (hero) {
+    hero.addEventListener('click', () => {
+      posthog.capture('cta click', {
+        location: 'hero',
+        offer_price: 317.60,
+        coupon: 'LEVANTA20'
+      });
+    });
+  }
+
+  if (offer) {
+    offer.addEventListener('click', () => {
+      posthog.capture('cta click', {
+        location: 'offer',
+        offer_price: 317.60,
+        coupon: 'LEVANTA20'
+      });
+    });
+  }
+
+  if (final) {
+    final.addEventListener('click', () => {
+      posthog.capture('cta click', {
+        location: 'final',
+        offer_price: 317.60,
+        coupon: 'LEVANTA20'
+      });
+    });
+  }
+
+  if (vsl) {
+    vsl.addEventListener('click', () => {
+      posthog.capture('vsl click');
+    });
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      posthog.capture('section view', { section: entry.target.id });
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.5 });
+
+  ['method-section', 'offer-section', 'faq-section'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) observer.observe(el);
+  });
+
+});
+</script>
+
+</body>
+</html>
